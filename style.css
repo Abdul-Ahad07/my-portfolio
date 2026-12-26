@@ -526,3 +526,51 @@ footer{border-top:1px solid var(--line);padding:52px 5vw 26px}
   .agent-status,.agent-stop{padding:4px 8px;font-size:9.5px}
   .agent-dots{display:none}
 }
+
+/* ==========================================================
+   WIREFRAME -> BUILT  (live build intro)
+   ========================================================== */
+body.is-loading main,
+body.is-loading footer,
+body.is-loading .nav{
+  opacity:0;
+  transition:opacity .45s ease;
+}
+
+.wf, .wf-img, .wf-box{
+  transition:color .5s ease, background-color .5s ease, opacity .5s ease,
+             filter .5s ease, outline-color .5s ease, box-shadow .5s ease;
+}
+
+/* text -> grey skeleton bar */
+.wf{
+  color:transparent !important;
+  background-color:rgba(120,140,180,.26) !important;
+  border-radius:3px;
+  text-shadow:none !important;
+  box-shadow:none !important;
+  -webkit-text-fill-color:transparent !important;
+}
+.wf *{color:transparent !important; -webkit-text-fill-color:transparent !important}
+.wf::after{display:none !important}
+
+/* image -> grey placeholder block */
+.wf-img{
+  filter:grayscale(1) brightness(.55) contrast(.8) !important;
+  opacity:.32 !important;
+}
+
+/* boxes -> blue figma-style selection outline */
+.wf-box{
+  outline:1.5px solid rgba(59,130,246,.8) !important;
+  outline-offset:5px !important;
+  box-shadow:0 0 0 1px rgba(59,130,246,.25) !important;
+}
+
+/* agent bar: same on every device */
+@media (max-width:640px){
+  .agent-dots{display:flex}
+  .agent-bar{gap:6px;padding:7px 9px;font-size:9.5px;bottom:10px;max-width:calc(100vw - 16px)}
+  .agent-progress{width:42px}
+  .agent-status,.agent-stop{padding:3px 7px;font-size:9px}
+}
