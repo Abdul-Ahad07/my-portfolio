@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Abdul Ahad">
+  <defs>
+    <linearGradient id="duo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f6bff"/>
+      <stop offset="0.45" stop-color="#5a3cf0"/>
+      <stop offset="0.72" stop-color="#c31b52"/>
+      <stop offset="1" stop-color="#e21b2c"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#duo)" d="M72 800 C 72 700, 122 642, 212 610 L 238 558 C 196 542, 172 498, 172 452 C 172 428, 152 418, 152 398 C 152 382, 166 378, 174 366 C 160 326, 166 266, 198 222 C 238 164, 302 140, 362 154 C 432 172, 468 238, 462 320 C 460 380, 442 420, 432 452 L 432 540 C 502 570, 540 640, 540 800 Z"/>
+</svg>
