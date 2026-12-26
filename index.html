@@ -375,6 +375,19 @@
   </div>
 </footer>
 
+<!-- live build overlay: agent cursors + status bar -->
+<div class="build-layer" id="buildLayer" aria-hidden="true"></div>
+
+<div class="agent-bar" id="agentBar" hidden>
+  <span class="agent-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span class="agent-count"><b id="agentCount">20</b> agents</span>
+  <span class="agent-sep">·</span>
+  <span class="agent-tokens"><b id="tokNum">0</b> / 200 tokens</span>
+  <span class="agent-progress"><i id="tokFill"></i></span>
+  <span class="agent-status" id="agentStatus">Running</span>
+  <button class="agent-stop" id="agentStop" type="button">Stop</button>
+</div>
+
 <script src="script.js"></script>
 </body>
 </html>
