@@ -88,9 +88,9 @@ button{font-family:inherit}
   position:relative;z-index:2;
   flex:1;
   display:grid;
-  grid-template-columns:1.05fr 1.05fr .55fr;
+  grid-template-columns:1fr 1.2fr .5fr;
   align-items:center;
-  gap:2vw;
+  gap:1.5vw;
   padding-bottom:40px;
 }
 
@@ -140,7 +140,7 @@ button{font-family:inherit}
   align-self:stretch;
 }
 .hero-photo img{
-  width:min(100%,520px);height:auto;
+  width:min(100%,560px);height:auto;
   filter:drop-shadow(0 30px 60px rgba(0,0,0,.55));
 }
 
