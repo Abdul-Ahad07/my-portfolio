@@ -249,7 +249,7 @@ button{font-family:inherit}
   transition:opacity .25s,transform .25s,filter .25s;
 }
 .tools-row img:hover{opacity:1;filter:grayscale(0) brightness(1);transform:translateY(-4px)}
-.tools-row img[alt="GitHub"]{filter:invert(1) brightness(1.4)}
+.tools-row img[alt="GitHub"],.tools-row img[alt="Gemini"]{filter:invert(1) brightness(1.4)}
 
 /* ---------- from wireframe to live ---------- */
 .showcase{
