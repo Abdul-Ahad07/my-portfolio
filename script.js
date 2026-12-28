@@ -363,3 +363,19 @@
   var yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 })();
+
+/* ---------- visit counter (pure JS, localStorage) ---------- */
+(function () {
+  var badge = document.getElementById('visitBadge');
+  if (!badge) return;
+  try {
+    var key = 'office_visits';
+    var n = parseInt(localStorage.getItem(key) || '0', 10) + 1;
+    localStorage.setItem(key, String(n));
+    badge.textContent = n >= 2
+      ? 'WELCOME BACK · VISIT ' + String(n).padStart(2, '0')
+      : 'VISIT ' + String(n).padStart(2, '0');
+    badge.classList.toggle('back', n >= 2);
+    badge.hidden = false;
+  } catch (e) {}
+})();

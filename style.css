@@ -574,3 +574,26 @@ body.is-loading .nav{
   .agent-progress{width:42px}
   .agent-status,.agent-stop{padding:3px 7px;font-size:9px}
 }
+
+/* ---------- visit counter badge ---------- */
+.visit-badge{
+  position:fixed;left:50%;top:14px;transform:translateX(-50%);
+  z-index:60;
+  padding:6px 12px;border-radius:99px;
+  border:1px solid rgba(255,255,255,.14);
+  background:rgba(10,10,12,.75);
+  font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#8f8f99;
+  backdrop-filter:blur(6px);
+  pointer-events:none;
+}
+.visit-badge.back{
+  color:var(--red);
+  border-color:rgba(226,27,44,.5);
+  box-shadow:0 0 18px rgba(226,27,44,.35);
+  animation:badge-in .5s ease both;
+}
+@keyframes badge-in{from{opacity:0;transform:translate(-50%,-8px)}to{opacity:1;transform:translate(-50%,0)}}
+
+@media (max-width:760px){
+  .visit-badge{top:52px;font-size:9px;padding:5px 10px}
+}
